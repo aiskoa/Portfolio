@@ -3,8 +3,6 @@ import { config } from "../../../config";
   import Box from "../../common/box";
   import { ReactElement, useState, useRef } from 'react';
   import { FiArrowLeft, FiArrowRight } from 'react-icons/fi';
-  import { SkillsIcon } from "../..";
-  import { SiCisco, SiHackthebox, SiDiscord } from "react-icons/si";
 
   interface ContactProps {
     translations: { [key: string]: string };
@@ -19,7 +17,7 @@ import { config } from "../../../config";
     const [currentIndex, setCurrentIndex] = useState(0);
     const carouselRef = useRef<HTMLDivElement>(null);
     const images = [
-      { src: "/providers/ipn.webp", alt: "IPN", icon: <SiDiscord size={24} /> }, // Ejemplo con un icono
+      { src: "/providers/ipn.webp", alt: "IPN" }, // Ejemplo con un icono
       { src: "/providers/aiep.webp", alt: "AIEP" },
       { src: "/providers/humble.webp", alt: "Humble" },
       { src: "/providers/nexdrak.webp", alt: "NexDrak" },
@@ -58,8 +56,7 @@ import { config } from "../../../config";
                 className="object-contain w-auto h-32 mx-auto mb-2" // Ajusta la altura de la imagen y añade margen inferior
                 loading="lazy"
               />
-              {image.icon && <div className="mt-1">{image.icon}</div>} {/* Renderiza el icono si existe */}
-              {image.alt && <p className="text-sm text-center">{image.alt}</p>} {/* Muestra el texto debajo si existe */}
+              {image.alt && <b><p className="text-sm text-center">{image.alt}</p></b>} {/* Muestra el texto debajo si existe */}
             </div>
           ))}
         </div>
@@ -122,10 +119,10 @@ import { config } from "../../../config";
             <br />
             <div className="flex flex-col items-center justify-around hover:justify-evenly">
               <p className="text-2xl text-center">{t("last_badges")}</p>
-              <div className="flex flex-wrap justify-center gap-4 mt-6">
+              <div className="flex flex-wrap justify-center gap-4 mt-">
+                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/mckinsey.jpg" width="60" alt="McKinsey & Company"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/sfpc.png" width="60" alt="CertiProf SFPC"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/MS-SC900.png" width="60" alt="Microsoft SC-900"></img>
-                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/mckinsey.jpg" width="60" alt="McKinsey & Company"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/oaif.png" width="60" alt="Offensive AI Foundation"></img>
               </div>
             </div>

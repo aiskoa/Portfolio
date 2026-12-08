@@ -26,7 +26,7 @@ import { config } from "../../../config";
       { src: "/providers/soundraw.webp", alt: "Soundraw" },
       { src: "/providers/rss.webp", alt: "Royal Space Society" },
       { src: "/providers/plug-patches.webp", alt: "Plug Patches" },
-      { src: "/providers/carnes-domicilio.webp", alt: "Carnes Domicilio", icon: <SiHackthebox size={24} /> } // Otro ejemplo con icono
+      { src: "/providers/carnes-domicilio.webp", alt: "Carnes Domicilio" } // Otro ejemplo con icono
     ];
 
     const prevSlide = () => {
@@ -122,10 +122,10 @@ import { config } from "../../../config";
             <br />
             <div className="flex flex-col items-center justify-around hover:justify-evenly">
               <p className="text-2xl text-center">{t("last_badges")}</p>
-              <div className="flex flex-wrap justify-center gap-4 mt-4">
+              <div className="flex flex-wrap justify-center gap-4 mt-6">
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/sfpc.png" width="60" alt="CertiProf SFPC"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/MS-SC900.png" width="60" alt="Microsoft SC-900"></img>
-                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/mckinsey.png" width="60" alt="McKinsey & Company"></img>
+                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/mckinsey.jpg" width="60" alt="McKinsey & Company"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/oaif.png" width="60" alt="Offensive AI Foundation"></img>
               </div>
             </div>

@@ -22,7 +22,9 @@ import { config } from "../../../config";
       { src: "/providers/ipn.webp", alt: "IPN", icon: <SiDiscord size={24} /> }, // Ejemplo con un icono
       { src: "/providers/aiep.webp", alt: "AIEP" },
       { src: "/providers/humble.webp", alt: "Humble" },
+      { src: "/providers/nexdrak.webp", alt: "NexDrak" },
       { src: "/providers/soundraw.webp", alt: "Soundraw" },
+      { src: "/providers/rss.webp", alt: "Royal Space Society" },
       { src: "/providers/plug-patches.webp", alt: "Plug Patches" },
       { src: "/providers/carnes-domicilio.webp", alt: "Carnes Domicilio", icon: <SiHackthebox size={24} /> } // Otro ejemplo con icono
     ];
@@ -121,8 +123,9 @@ import { config } from "../../../config";
             <div className="flex flex-col items-center justify-around hover:justify-evenly">
               <p className="text-2xl text-center">{t("last_badges")}</p>
               <div className="flex flex-wrap justify-center gap-4 mt-4">
+                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/sfpc.png" width="60" alt="CertiProf SFPC"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/MS-SC900.png" width="60" alt="Microsoft SC-900"></img>
-                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/IBM-CME.png" width="60" alt="IBM Career Management Essentials"></img>
+                <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/mckinsey.png" width="60" alt="McKinsey & Company"></img>
                 <img className="pointer-events-none focus:pointer-events-auto" draggable="false" loading="lazy" src="/badges/oaif.png" width="60" alt="Offensive AI Foundation"></img>
               </div>
             </div>
@@ -134,7 +137,7 @@ import { config } from "../../../config";
             <p className="flex select-none justify-evenly">{t("faq")}</p>
             {/* 𝕽♛ */}
 
-            {/* <ImageCarousel/> */}
+            <ImageCarousel/>
             <br />
 
             <div className="flex text-xs border-2 border-gray-300 border-solid rounded-md justify-evenly dark:border-white">
